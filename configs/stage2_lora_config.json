@@ -1,0 +1,23 @@
+{
+  "adapter_config_source": "lambda2/final/adapter/stage2/adapter_config.json",
+  "base_model": "Qwen2.5-VL-7B-Instruct",
+  "stage1_adapter": {
+    "status": "frozen_in_stage2",
+    "r": 128,
+    "lora_alpha": 256,
+    "llm_layers_1indexed": "1-28"
+  },
+  "stage2_adapter_lambda2": {
+    "status": "trainable_in_stage2",
+    "r": 64,
+    "lora_alpha": 128,
+    "frozen_modules": [
+      "model.visual (Anchor ViT Phi_o)",
+      "model.language_model.layers.0..14 (Decoder Layers 1-15)"
+    ],
+    "lora_tuned_modules": [
+      "model.visual_low_level.blocks.0..31 + merger (Forensic ViT Phi_a)",
+      "model.language_model.layers.15..27 (Decoder Layers 16-28)"
+    ]
+  }
+}

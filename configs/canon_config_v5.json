@@ -1,0 +1,33 @@
+{
+  "selected_canon_mode": "dup5_crf23",
+  "details": {
+    "mp4_ref": {
+      "real_fpr": 0.0667,
+      "fake_rec": 0.9667
+    },
+    "none": {
+      "real_fpr": 0.2833,
+      "fake_rec": 0.95,
+      "hd_444_probe_fpr": 0.3333,
+      "median_abs_diff_vs_mp4": 1.8125
+    },
+    "dup5_crf23": {
+      "real_fpr": 0.0667,
+      "fake_rec": 0.95,
+      "hd_444_probe_fpr": 0.0667,
+      "median_abs_diff_vs_mp4": 0.375
+    },
+    "intra_crf23": {
+      "real_fpr": 0.0667,
+      "fake_rec": 0.9333,
+      "hd_444_probe_fpr": 0.0667,
+      "median_abs_diff_vs_mp4": 0.375
+    },
+    "gop4_crf22": {
+      "real_fpr": 0.0667,
+      "fake_rec": 0.95,
+      "hd_444_probe_fpr": 0.0833,
+      "median_abs_diff_vs_mp4": 0.25
+    }
+  }
+}

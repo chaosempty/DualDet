@@ -1,0 +1,346 @@
+{
+  "cells": {
+    "raw_train__raw_test": {
+      "n_aligned_clips": 3160,
+      "dev_stats": {
+        "n": 480,
+        "m_real": -7.375,
+        "m_fake": 8.8125,
+        "mu": 0.7188,
+        "sigma": 8.0938,
+        "rel_offset": 0.0888
+      },
+      "standalone_thr0": {
+        "n_pairs": 0,
+        "acc": 87.31,
+        "recall": 84.67,
+        "specificity": 89.95,
+        "f1": 85.89,
+        "auroc": 93.96
+      },
+      "standalone_dev_centered": {
+        "n_pairs": 0,
+        "acc": 86.58,
+        "recall": 83.21,
+        "specificity": 89.95,
+        "f1": 84.87,
+        "auroc": 93.96
+      },
+      "dualdet_fused_uncentered_z2": {
+        "n_pairs": 0,
+        "acc": 90.98,
+        "recall": 91.68,
+        "specificity": 90.28,
+        "f1": 90.76,
+        "auroc": 97.15
+      },
+      "dualdet_fused_centered_z2": {
+        "n_pairs": 0,
+        "acc": 91.37,
+        "recall": 91.37,
+        "specificity": 91.37,
+        "f1": 91.06,
+        "auroc": 97.12
+      }
+    },
+    "raw_train__h264_test": {
+      "n_aligned_clips": 3160,
+      "dev_stats": {
+        "n": 480,
+        "m_real": -8.375,
+        "m_fake": 8.4375,
+        "mu": 0.0313,
+        "sigma": 8.4063,
+        "rel_offset": 0.0037
+      },
+      "standalone_thr0": {
+        "n_pairs": 0,
+        "acc": 87.78,
+        "recall": 78.61,
+        "specificity": 96.95,
+        "f1": 83.85,
+        "auroc": 95.39
+      },
+      "standalone_dev_centered": {
+        "n_pairs": 0,
+        "acc": 87.73,
+        "recall": 78.51,
+        "specificity": 96.95,
+        "f1": 83.79,
+        "auroc": 95.39
+      },
+      "dualdet_fused_uncentered_z2": {
+        "n_pairs": 0,
+        "acc": 94.07,
+        "recall": 92.56,
+        "specificity": 95.58,
+        "f1": 93.72,
+        "auroc": 97.74
+      },
+      "dualdet_fused_centered_z2": {
+        "n_pairs": 0,
+        "acc": 94.05,
+        "recall": 92.53,
+        "specificity": 95.58,
+        "f1": 93.7,
+        "auroc": 97.74
+      }
+    },
+    "h264_train__raw_test": {
+      "n_aligned_clips": 3160,
+      "dev_stats": {
+        "n": 480,
+        "m_real": -7.0,
+        "m_fake": 11.0,
+        "mu": 2.0,
+        "sigma": 9.0,
+        "rel_offset": 0.2222
+      },
+      "standalone_thr0": {
+        "n_pairs": 0,
+        "acc": 81.68,
+        "recall": 92.9,
+        "specificity": 70.47,
+        "f1": 83.23,
+        "auroc": 92.22
+      },
+      "standalone_dev_centered": {
+        "n_pairs": 0,
+        "acc": 83.58,
+        "recall": 90.64,
+        "specificity": 76.51,
+        "f1": 84.21,
+        "auroc": 92.22
+      },
+      "dualdet_fused_uncentered_z2": {
+        "n_pairs": 0,
+        "acc": 86.14,
+        "recall": 95.92,
+        "specificity": 76.36,
+        "f1": 87.32,
+        "auroc": 96.69
+      },
+      "dualdet_fused_centered_z2": {
+        "n_pairs": 0,
+        "acc": 87.13,
+        "recall": 94.36,
+        "specificity": 79.9,
+        "f1": 87.89,
+        "auroc": 96.72
+      }
+    },
+    "h264_train__h264_test": {
+      "n_aligned_clips": 3160,
+      "dev_stats": {
+        "n": 480,
+        "m_real": -9.25,
+        "m_fake": 10.5,
+        "mu": 0.625,
+        "sigma": 9.875,
+        "rel_offset": 0.0633
+      },
+      "standalone_thr0": {
+        "n_pairs": 0,
+        "acc": 90.77,
+        "recall": 85.8,
+        "specificity": 95.75,
+        "f1": 88.39,
+        "auroc": 95.92
+      },
+      "standalone_dev_centered": {
+        "n_pairs": 0,
+        "acc": 90.88,
+        "recall": 85.36,
+        "specificity": 96.39,
+        "f1": 88.34,
+        "auroc": 95.92
+      },
+      "dualdet_fused_uncentered_z2": {
+        "n_pairs": 0,
+        "acc": 95.38,
+        "recall": 95.19,
+        "specificity": 95.58,
+        "f1": 95.19,
+        "auroc": 98.09
+      },
+      "dualdet_fused_centered_z2": {
+        "n_pairs": 0,
+        "acc": 95.24,
+        "recall": 94.9,
+        "specificity": 95.58,
+        "f1": 95.04,
+        "auroc": 98.06
+      }
+    }
+  },
+  "bootstrap_vs_h264_h264": {
+    "raw_train__raw_test": {
+      "standalone_h264_minus_cmp": {
+        "acc": {
+          "diff": 3.47,
+          "lo": 1.55,
+          "hi": 5.58
+        },
+        "recall": {
+          "diff": 1.14,
+          "lo": -0.18,
+          "hi": 2.35
+        },
+        "specificity": {
+          "diff": 5.79,
+          "lo": 2.2,
+          "hi": 9.83
+        },
+        "f1": {
+          "diff": 2.5,
+          "lo": 0.65,
+          "hi": 4.49
+        },
+        "auroc": {
+          "diff": 1.97,
+          "lo": 1.01,
+          "hi": 2.97
+        }
+      },
+      "fused_h264_minus_cmp": {
+        "acc": {
+          "diff": 4.4,
+          "lo": 2.83,
+          "hi": 6.16
+        },
+        "recall": {
+          "diff": 3.5,
+          "lo": 2.7,
+          "hi": 4.31
+        },
+        "specificity": {
+          "diff": 5.3,
+          "lo": 2.24,
+          "hi": 8.82
+        },
+        "f1": {
+          "diff": 4.44,
+          "lo": 3.01,
+          "hi": 6.0
+        },
+        "auroc": {
+          "diff": 0.94,
+          "lo": 0.55,
+          "hi": 1.34
+        }
+      }
+    },
+    "raw_train__h264_test": {
+      "standalone_h264_minus_cmp": {
+        "acc": {
+          "diff": 3.0,
+          "lo": 1.85,
+          "hi": 3.94
+        },
+        "recall": {
+          "diff": 7.2,
+          "lo": 6.17,
+          "hi": 8.29
+        },
+        "specificity": {
+          "diff": -1.2,
+          "lo": -3.04,
+          "hi": 0.0
+        },
+        "f1": {
+          "diff": 4.54,
+          "lo": 3.24,
+          "hi": 5.75
+        },
+        "auroc": {
+          "diff": 0.53,
+          "lo": 0.27,
+          "hi": 0.81
+        }
+      },
+      "fused_h264_minus_cmp": {
+        "acc": {
+          "diff": 1.31,
+          "lo": 1.01,
+          "hi": 1.61
+        },
+        "recall": {
+          "diff": 2.63,
+          "lo": 2.02,
+          "hi": 3.23
+        },
+        "specificity": {
+          "diff": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "f1": {
+          "diff": 1.48,
+          "lo": 1.13,
+          "hi": 1.84
+        },
+        "auroc": {
+          "diff": 0.35,
+          "lo": 0.21,
+          "hi": 0.5
+        }
+      }
+    },
+    "h264_train__raw_test": {
+      "standalone_h264_minus_cmp": {
+        "acc": {
+          "diff": 9.09,
+          "lo": 5.79,
+          "hi": 12.35
+        },
+        "recall": {
+          "diff": -7.1,
+          "lo": -8.27,
+          "hi": -6.05
+        },
+        "specificity": {
+          "diff": 25.28,
+          "lo": 18.74,
+          "hi": 31.88
+        },
+        "f1": {
+          "diff": 5.17,
+          "lo": 2.49,
+          "hi": 7.73
+        },
+        "auroc": {
+          "diff": 3.7,
+          "lo": 2.5,
+          "hi": 5.02
+        }
+      },
+      "fused_h264_minus_cmp": {
+        "acc": {
+          "diff": 9.24,
+          "lo": 6.35,
+          "hi": 12.32
+        },
+        "recall": {
+          "diff": -0.74,
+          "lo": -1.35,
+          "hi": -0.16
+        },
+        "specificity": {
+          "diff": 19.22,
+          "lo": 13.41,
+          "hi": 25.38
+        },
+        "f1": {
+          "diff": 7.87,
+          "lo": 5.51,
+          "hi": 10.26
+        },
+        "auroc": {
+          "diff": 1.41,
+          "lo": 0.93,
+          "hi": 1.93
+        }
+      }
+    }
+  }
+}

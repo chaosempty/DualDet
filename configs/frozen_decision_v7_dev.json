@@ -1,0 +1,31 @@
+{
+  "skyra_dev_stats": {
+    "mid": -16.70312514733814,
+    "span": 8.703124852661858,
+    "real_median": -25.40625,
+    "fake_median": -8.000000294676283
+  },
+  "models": {
+    "lambda2_base": {
+      "v5_dev_span": 9.875000715255737,
+      "extra_adapter_params": 0,
+      "expected_vif_bench_hybrid_or": {
+        "acc": 95.38,
+        "recall": 95.19,
+        "specificity": 95.58,
+        "f1": 95.19,
+        "auroc": 98.09
+      }
+    },
+    "v5_l0": {
+      "v5_dev_span": 11.1053147315979,
+      "v5_real_median": -10.374390602111816,
+      "v5_fake_median": 11.836238861083984
+    },
+    "v5_l2": {
+      "v5_dev_span": 10.176061630249023,
+      "v5_real_median": -9.778562545776367,
+      "v5_fake_median": 10.57356071472168
+    }
+  }
+}

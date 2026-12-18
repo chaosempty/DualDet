@@ -1,0 +1,651 @@
+{
+  "dev_overlap": {
+    "counts": {
+      "train": 8260,
+      "dev": 480,
+      "bench": 3160
+    },
+    "dev_vs_cntf_train": {
+      "sha256_overlap": 1,
+      "norm_video_id_overlap": 0,
+      "sample_norm_id_overlaps": []
+    },
+    "dev_vs_vif_bench": {
+      "sha256_overlap": 1,
+      "norm_video_id_overlap": 0,
+      "sample_norm_id_overlaps": []
+    },
+    "skyra_upstream_train": "not_provided (pass --skyra-train-manifest to verify)",
+    "sha256_overlap_resolution": {
+      "shared_hash_dev_train_bench": "6a4b832c483cbf83a8da167e3eaef31649777e9a747f7e0e3b4b1e37eb539c6f",
+      "cause": "Solid-white blank synthetic clips (256x384, min=255, max=255, unique_vals=1) from CogVideoX1.5-5B-T (3 in train, 3 in dev, 2 in bench).",
+      "second_train_bench_hash": "c023e5e90fef659ab43e6bab1089d5798194bcc6cb3c160b95916639a0612754",
+      "second_cause": "Solid-black blank synthetic clips (256x384, min=0, max=0, unique_vals=1) from CogVideoX1.5-5B-T (1 in train, 4 in bench; 0 in dev).",
+      "calibration_sensitivity_excluding_3_blank_dev_pairs": {
+        "all_480": {
+          "sky_mid": -16.703125,
+          "sky_span": 8.703125,
+          "temp_m0": -9.25,
+          "temp_m1": 10.5,
+          "temp_span": 9.875001
+        },
+        "clean_474": {
+          "sky_mid": -16.6875,
+          "sky_span": 8.6875,
+          "temp_m0": -9.25,
+          "temp_m1": 10.5,
+          "temp_span": 9.875003
+        }
+      }
+    }
+  },
+  "vifbench_units": {
+    "total_manifest_rows": 3160,
+    "unique_real_videos": 165,
+    "unique_real_by_source": {
+      "Panda-70M": 70,
+      "HD-VILA": 65,
+      "Kinetics-400": 30
+    },
+    "duplicate_real_ids": 0,
+    "total_fake_videos": 2995,
+    "duplicate_fake_ids_within_gen": 0,
+    "total_valid_pairs": 2983,
+    "unpaired_fakes": 12,
+    "real_reuse_stats": {
+      "min": 13,
+      "median": 18.0,
+      "max": 19,
+      "unused_reals": 0
+    },
+    "per_subset_pairs": {
+      "Wan2.1-T2V-1.3B": {
+        "n_fake": 165,
+        "n_paired": 165
+      },
+      "CogVideoX1.5-5B-T": {
+        "n_fake": 165,
+        "n_paired": 165
+      },
+      "Wan2.2-TI2V-5B-T": {
+        "n_fake": 165,
+        "n_paired": 165
+      },
+      "Wan2.2-TI2V-5B-I": {
+        "n_fake": 165,
+        "n_paired": 165
+      },
+      "HunyuanVideo": {
+        "n_fake": 164,
+        "n_paired": 164
+      },
+      "HunyuanVideo-I2V": {
+        "n_fake": 165,
+        "n_paired": 165
+      },
+      "Wan2.1-VACE-1.3B-T": {
+        "n_fake": 165,
+        "n_paired": 165
+      },
+      "Wan2.2-T2V-14B": {
+        "n_fake": 165,
+        "n_paired": 165
+      },
+      "Wan2.2-I2V-14B": {
+        "n_fake": 165,
+        "n_paired": 165
+      },
+      "SkyReels-V2": {
+        "n_fake": 165,
+        "n_paired": 165
+      },
+      "SkyReels-V2-I2V-14B-540P": {
+        "n_fake": 164,
+        "n_paired": 164
+      },
+      "LTX-Video-13B-T": {
+        "n_fake": 165,
+        "n_paired": 162
+      },
+      "LTX-Video-13B-I": {
+        "n_fake": 165,
+        "n_paired": 165
+      },
+      "gen4-turbo": {
+        "n_fake": 121,
+        "n_paired": 112
+      },
+      "hailuo": {
+        "n_fake": 137,
+        "n_paired": 137
+      },
+      "pika-v2": {
+        "n_fake": 151,
+        "n_paired": 151
+      },
+      "pixverse-v4-5": {
+        "n_fake": 152,
+        "n_paired": 152
+      },
+      "kling-v1": {
+        "n_fake": 141,
+        "n_paired": 141
+      },
+      "sora-2": {
+        "n_fake": 150,
+        "n_paired": 150
+      }
+    },
+    "cntf_lambda2_base_real_fpr_by_source": {
+      "Panda-70M": {
+        "n": 70,
+        "fp": 1,
+        "fpr_pct": 1.43
+      },
+      "HD-VILA": {
+        "n": 65,
+        "fp": 4,
+        "fpr_pct": 6.15
+      },
+      "Kinetics-400": {
+        "n": 30,
+        "fp": 2,
+        "fpr_pct": 6.67
+      },
+      "all_real_total": {
+        "n": 165,
+        "fp": 7,
+        "fpr_pct": 4.24
+      }
+    }
+  },
+  "genvideo_audit": {
+    "n_aligned": 9302,
+    "n_real": 1000,
+    "skyra": {
+      "real_spec": 98.9,
+      "macro_bal_acc": 67.3246,
+      "macro_recall": 35.7492,
+      "macro_bal_f1": 49.0184,
+      "per_gen": {
+        "fake_Crafter": {
+          "n": 1398,
+          "recall": 64.95,
+          "bal_acc": 81.92,
+          "bal_f1": 78.23
+        },
+        "fake_Gen2": {
+          "n": 1380,
+          "recall": 38.84,
+          "bal_acc": 68.87,
+          "bal_f1": 55.51
+        },
+        "fake_HotShot": {
+          "n": 700,
+          "recall": 6.71,
+          "bal_acc": 52.81,
+          "bal_f1": 12.46
+        },
+        "fake_Lavie": {
+          "n": 1400,
+          "recall": 43.29,
+          "bal_acc": 71.09,
+          "bal_f1": 59.96
+        },
+        "fake_ModelScope": {
+          "n": 700,
+          "recall": 26.43,
+          "bal_acc": 62.66,
+          "bal_f1": 41.45
+        },
+        "fake_MoonValley": {
+          "n": 626,
+          "recall": 52.56,
+          "bal_acc": 75.73,
+          "bal_f1": 68.41
+        },
+        "fake_MorphStudio": {
+          "n": 700,
+          "recall": 31.71,
+          "bal_acc": 65.31,
+          "bal_f1": 47.76
+        },
+        "fake_Show_1": {
+          "n": 700,
+          "recall": 8.0,
+          "bal_acc": 53.45,
+          "bal_f1": 14.67
+        },
+        "fake_Sora": {
+          "n": 56,
+          "recall": 64.29,
+          "bal_acc": 81.59,
+          "bal_f1": 77.74
+        },
+        "fake_WildScrape": {
+          "n": 642,
+          "recall": 20.72,
+          "bal_acc": 59.81,
+          "bal_f1": 34.01
+        }
+      }
+    },
+    "cntf": {
+      "real_spec": 99.0,
+      "macro_bal_acc": 87.5861,
+      "macro_recall": 76.1722,
+      "macro_bal_f1": 83.6841,
+      "per_gen": {
+        "fake_Crafter": {
+          "n": 1398,
+          "recall": 88.27,
+          "bal_acc": 93.63,
+          "bal_f1": 93.27
+        },
+        "fake_Gen2": {
+          "n": 1380,
+          "recall": 67.03,
+          "bal_acc": 83.01,
+          "bal_f1": 79.78
+        },
+        "fake_HotShot": {
+          "n": 700,
+          "recall": 97.43,
+          "bal_acc": 98.21,
+          "bal_f1": 98.2
+        },
+        "fake_Lavie": {
+          "n": 1400,
+          "recall": 99.36,
+          "bal_acc": 99.18,
+          "bal_f1": 99.18
+        },
+        "fake_ModelScope": {
+          "n": 700,
+          "recall": 33.43,
+          "bal_acc": 66.21,
+          "bal_f1": 49.73
+        },
+        "fake_MoonValley": {
+          "n": 626,
+          "recall": 98.08,
+          "bal_acc": 98.54,
+          "bal_f1": 98.53
+        },
+        "fake_MorphStudio": {
+          "n": 700,
+          "recall": 41.29,
+          "bal_acc": 70.14,
+          "bal_f1": 58.03
+        },
+        "fake_Show_1": {
+          "n": 700,
+          "recall": 98.0,
+          "bal_acc": 98.5,
+          "bal_f1": 98.49
+        },
+        "fake_Sora": {
+          "n": 56,
+          "recall": 82.14,
+          "bal_acc": 90.57,
+          "bal_f1": 89.7
+        },
+        "fake_WildScrape": {
+          "n": 642,
+          "recall": 56.7,
+          "bal_acc": 77.85,
+          "bal_f1": 71.91
+        }
+      }
+    },
+    "dualdet": {
+      "real_spec": 98.4,
+      "macro_bal_acc": 88.3114,
+      "macro_recall": 78.2229,
+      "macro_bal_f1": 85.5481,
+      "per_gen": {
+        "fake_Crafter": {
+          "n": 1398,
+          "recall": 87.55,
+          "bal_acc": 92.98,
+          "bal_f1": 92.57
+        },
+        "fake_Gen2": {
+          "n": 1380,
+          "recall": 69.2,
+          "bal_acc": 83.8,
+          "bal_f1": 81.03
+        },
+        "fake_HotShot": {
+          "n": 700,
+          "recall": 95.29,
+          "bal_acc": 96.84,
+          "bal_f1": 96.79
+        },
+        "fake_Lavie": {
+          "n": 1400,
+          "recall": 99.43,
+          "bal_acc": 98.91,
+          "bal_f1": 98.92
+        },
+        "fake_ModelScope": {
+          "n": 700,
+          "recall": 52.86,
+          "bal_acc": 75.63,
+          "bal_f1": 68.44
+        },
+        "fake_MoonValley": {
+          "n": 626,
+          "recall": 96.81,
+          "bal_acc": 97.6,
+          "bal_f1": 97.58
+        },
+        "fake_MorphStudio": {
+          "n": 700,
+          "recall": 46.57,
+          "bal_acc": 72.49,
+          "bal_f1": 62.86
+        },
+        "fake_Show_1": {
+          "n": 700,
+          "recall": 96.86,
+          "bal_acc": 97.63,
+          "bal_f1": 97.61
+        },
+        "fake_Sora": {
+          "n": 56,
+          "recall": 83.93,
+          "bal_acc": 91.16,
+          "bal_f1": 90.48
+        },
+        "fake_WildScrape": {
+          "n": 642,
+          "recall": 53.74,
+          "bal_acc": 76.07,
+          "bal_f1": 69.19
+        }
+      }
+    },
+    "dual_minus_cntf_per_gen": {
+      "fake_Crafter": {
+        "d_recall": -0.72,
+        "d_bal_acc": -0.65
+      },
+      "fake_Gen2": {
+        "d_recall": 2.17,
+        "d_bal_acc": 0.79
+      },
+      "fake_HotShot": {
+        "d_recall": -2.14,
+        "d_bal_acc": -1.37
+      },
+      "fake_Lavie": {
+        "d_recall": 0.07,
+        "d_bal_acc": -0.27
+      },
+      "fake_ModelScope": {
+        "d_recall": 19.43,
+        "d_bal_acc": 9.42
+      },
+      "fake_MoonValley": {
+        "d_recall": -1.27,
+        "d_bal_acc": -0.94
+      },
+      "fake_MorphStudio": {
+        "d_recall": 5.28,
+        "d_bal_acc": 2.35
+      },
+      "fake_Show_1": {
+        "d_recall": -1.14,
+        "d_bal_acc": -0.87
+      },
+      "fake_Sora": {
+        "d_recall": 1.79,
+        "d_bal_acc": 0.59
+      },
+      "fake_WildScrape": {
+        "d_recall": -2.96,
+        "d_bal_acc": -1.78
+      }
+    },
+    "generator_win_loss": {
+      "bal_acc": {
+        "improved": 4,
+        "dropped": 6,
+        "tied": 0
+      },
+      "recall": {
+        "improved": 5,
+        "dropped": 5,
+        "tied": 0
+      }
+    },
+    "leave_one_generator_out": {
+      "fake_Crafter": {
+        "d_macro_bal_acc": 0.88,
+        "d_macro_recall": 2.36,
+        "d_macro_bal_f1": 2.15
+      },
+      "fake_Gen2": {
+        "d_macro_bal_acc": 0.72,
+        "d_macro_recall": 2.04,
+        "d_macro_bal_f1": 1.93
+      },
+      "fake_HotShot": {
+        "d_macro_bal_acc": 0.96,
+        "d_macro_recall": 2.52,
+        "d_macro_bal_f1": 2.23
+      },
+      "fake_Lavie": {
+        "d_macro_bal_acc": 0.84,
+        "d_macro_recall": 2.27,
+        "d_macro_bal_f1": 2.1
+      },
+      "fake_ModelScope": {
+        "d_macro_bal_acc": -0.24,
+        "d_macro_recall": 0.12,
+        "d_macro_bal_f1": -0.01
+      },
+      "fake_MoonValley": {
+        "d_macro_bal_acc": 0.91,
+        "d_macro_recall": 2.42,
+        "d_macro_bal_f1": 2.18
+      },
+      "fake_MorphStudio": {
+        "d_macro_bal_acc": 0.55,
+        "d_macro_recall": 1.69,
+        "d_macro_bal_f1": 1.53
+      },
+      "fake_Show_1": {
+        "d_macro_bal_acc": 0.9,
+        "d_macro_recall": 2.41,
+        "d_macro_bal_f1": 2.17
+      },
+      "fake_Sora": {
+        "d_macro_bal_acc": 0.74,
+        "d_macro_recall": 2.08,
+        "d_macro_bal_f1": 1.99
+      },
+      "fake_WildScrape": {
+        "d_macro_bal_acc": 1.0,
+        "d_macro_recall": 2.61,
+        "d_macro_bal_f1": 2.37
+      }
+    },
+    "shared_real_bootstrap_ci": {
+      "dual_minus_cntf_bal_acc": {
+        "point_mean": 0.73,
+        "ci95_lo": 0.16,
+        "ci95_hi": 1.31
+      },
+      "dual_minus_cntf_recall": {
+        "point_mean": 2.05,
+        "ci95_lo": 1.22,
+        "ci95_hi": 2.91
+      },
+      "dual_minus_cntf_bal_f1": {
+        "point_mean": 1.87,
+        "ci95_lo": 1.15,
+        "ci95_hi": 2.63
+      },
+      "dual_minus_skyra_bal_acc": {
+        "point_mean": 20.99,
+        "ci95_lo": 20.3,
+        "ci95_hi": 21.7
+      }
+    },
+    "threshold_rule": "strict > 0.0 (matching Eq. 6 and ViF-Bench eval_metrics.py)",
+    "identity_and_zero_score_audit": {
+      "n_v5": 9302,
+      "n_skyra": 9302,
+      "unique_sha256_v5": 9302,
+      "unique_sha256_skyra": 9302,
+      "unique_composite_keys_both": 9302,
+      "sha_to_identity_mismatches": 0,
+      "exact_zero_scores": {
+        "z1": 0,
+        "z2_cntf": 3,
+        "equal_sum": 0,
+        "max_or": 2,
+        "hybrid_or": 0
+      },
+      "note": "DualDet Hybrid-OR and EqualSum have 0 exact-zero scores (identical under >0 and >=0); standalone CN-TF has 3 exact-zero fake scores (87.59% under >0 vs 87.61% under >=0)."
+    }
+  },
+  "vifbench_2983_full_reeval": {
+    "root_cause_fixed": "dev_calibrate_and_eval_planB.py previously keyed dicts by video_sha256, collapsing duplicate-content clips in CogVideoX1.5-5B-T (-4 pairs: 2 white, 4 black -> 161 vs 165) and LTX-Video-13B-T (-7 pairs: 2+2+6 identical hashes -> 155 vs 162). Fixed to composite key (label, generator, norm_id).",
+    "total_valid_pairs": 2983,
+    "table1_updated_columns": {
+      "CogVideoX1.5-5B-T": {
+        "num_pairs": 165,
+        "acc": 97.88,
+        "recall": 100.0,
+        "spec": 95.76,
+        "f1": 97.92
+      },
+      "LTX-Video-13B-T": {
+        "num_pairs": 162,
+        "acc": 97.84,
+        "recall": 100.0,
+        "spec": 95.68,
+        "f1": 97.89
+      }
+    },
+    "table1_mean_dualdet": {
+      "acc": 95.38,
+      "recall": 95.19,
+      "spec": 95.58,
+      "f1": 95.19,
+      "auroc": 98.09
+    },
+    "bootstrap_dualdet_minus_skyra_native_B2000": {
+      "acc": {
+        "diff": 3.98,
+        "lo": 2.65,
+        "hi": 5.0
+      },
+      "recall": {
+        "diff": 9.8,
+        "lo": 8.61,
+        "hi": 10.96
+      },
+      "specificity": {
+        "diff": -1.85,
+        "lo": -4.29,
+        "hi": 0.0
+      },
+      "f1": {
+        "diff": 5.34,
+        "lo": 3.98,
+        "hi": 6.53
+      }
+    },
+    "group_macro_acc": {
+      "T2V_open": 96.96,
+      "I2V_open": 94.36,
+      "commercial": 94.13,
+      "seen_generators": 96.66,
+      "unseen_generators": 94.79
+    },
+    "table3_robustness_verified_pairs": 2983,
+    "table4_all_rows_verified_pairs": 2983,
+    "unseen_subgroup_acc_exact": {
+      "seen_6": 96.66,
+      "unseen_13": 94.7925,
+      "unseen_open_t2v_4": 96.2023,
+      "unseen_open_i2v_3": 94.2338,
+      "unseen_commercial_6": 94.1319
+    },
+    "logistic_5pct_dev_fpr_provenance": "94.45% (EqualSum 94.47%, Hybrid-OR 94.39%) is computed on all 2,983 aligned pairs using the exact same torch L2-regularized Logistic model (seed=42, lr=0.05, 1000 steps) reported in Table 4 (92.93% at thr=0, 98.18% AUROC) with threshold set at the 95th percentile of D-dev real scores. Earlier 94.93% came from a different ad-hoc logistic fit and is replaced for exact consistency with Table 4."
+  },
+  "temporal_probe_audit": {
+    "probe_150_i2v_plus_25_real": {
+      "source_dir": "/data/dualdet/new/skyra_v7_20261202/temporal_diag/",
+      "n_i2v_fake": 150,
+      "n_real": 25,
+      "skyra_rl_recall": {
+        "normal_hits": 118,
+        "normal_pct": 78.67,
+        "shuffled_hits": 113,
+        "shuffled_pct": 75.33,
+        "delta_pp": -3.33
+      },
+      "cntf_recall": {
+        "normal_hits": 130,
+        "normal_pct": 86.67,
+        "shuffled_hits": 105,
+        "shuffled_pct": 70.0,
+        "delta_pp": -16.67
+      },
+      "cntf_on_unconditioned_skyra_missed_n32": {
+        "n_missed_by_skyra": 32,
+        "normal_hits": 25,
+        "normal_pct": 78.125,
+        "shuffled_hits": 15,
+        "shuffled_pct": 46.875,
+        "delta_pp": -31.25
+      },
+      "conditioning_fix_note": "Earlier draft reported 100.0% -> 60.0% (-40.0 pp), which conditioned on the 25 clips missed by Skyra-RL* AND hit by CN-TF in normal order (25/25 -> 15/25). Replaced across Figure 1(b) and Section 3.4 with the unconditioned n=32 Skyra-missed subset (25/32 -> 15/32, 78.1% -> 46.9%, -31.2 pp)."
+    },
+    "probe_180_i2v_plus_30_real": {
+      "source_file": "/data/dualdet/new/icme_rebuttal_ablations/probe_results/probe_summary.json",
+      "n_i2v_fake": 180,
+      "n_real": 30,
+      "n_missed_by_skyra": 54,
+      "normal_overall_recall_pct": 87.22,
+      "normal_missed_recall_pct": 85.19,
+      "normal_real_spec_pct": 93.33,
+      "shuffle_3seed_overall_mean_std_pct": "71.85 +- 0.94 (std across 3 seeds)",
+      "shuffle_3seed_missed_mean_std_pct": "66.67 +- 1.51 (std across 3 seeds)",
+      "shuffle_3seed_real_spec_mean_std_pct": "92.22 +- 1.57 (std across 3 seeds)",
+      "reversal_overall_recall_pct": 72.78,
+      "reversal_missed_recall_pct": 64.81,
+      "reversal_real_spec_pct": 93.33,
+      "local_adjacent_swap_overall_recall_pct": 88.33
+    }
+  },
+  "table1_cntf_per_subset_2983": {
+    "paired_macro": {"acc": 90.77, "recall": 85.8, "specificity": 95.75, "f1": 88.39, "auroc": 95.92},
+    "per_subset": {
+      "Wan2.1-T2V-1.3B": {"n_pairs": 165, "acc": 97.88, "r": 100.0, "f1": 97.92},
+      "CogVideoX1.5-5B-T": {"n_pairs": 165, "acc": 97.88, "r": 100.0, "f1": 97.92},
+      "Wan2.2-TI2V-5B-T": {"n_pairs": 165, "acc": 97.58, "r": 99.39, "f1": 97.62},
+      "Wan2.2-TI2V-5B-I": {"n_pairs": 165, "acc": 82.42, "r": 69.09, "f1": 79.72},
+      "HunyuanVideo": {"n_pairs": 164, "acc": 97.26, "r": 98.78, "f1": 97.3},
+      "HunyuanVideo-I2V": {"n_pairs": 165, "acc": 96.97, "r": 98.18, "f1": 97.01},
+      "Wan2.1-VACE-1.3B-T": {"n_pairs": 165, "acc": 91.21, "r": 86.67, "f1": 90.79},
+      "Wan2.2-T2V-14B": {"n_pairs": 165, "acc": 97.88, "r": 100.0, "f1": 97.92},
+      "Wan2.2-I2V-14B": {"n_pairs": 165, "acc": 77.88, "r": 60.0, "f1": 73.06},
+      "SkyReels-V2": {"n_pairs": 165, "acc": 97.88, "r": 100.0, "f1": 97.92},
+      "SkyReels-V2-I2V-14B-540P": {"n_pairs": 164, "acc": 93.9, "r": 92.07, "f1": 93.79},
+      "LTX-Video-13B-T": {"n_pairs": 162, "acc": 97.84, "r": 100.0, "f1": 97.89},
+      "LTX-Video-13B-I": {"n_pairs": 165, "acc": 93.03, "r": 90.3, "f1": 92.83},
+      "gen4-turbo": {"n_pairs": 112, "acc": 54.91, "r": 13.39, "f1": 22.9},
+      "hailuo": {"n_pairs": 137, "acc": 82.12, "r": 69.34, "f1": 79.5},
+      "pika-v2": {"n_pairs": 151, "acc": 96.69, "r": 98.01, "f1": 96.73},
+      "pixverse-v4-5": {"n_pairs": 152, "acc": 93.09, "r": 89.47, "f1": 92.83},
+      "kling-v1": {"n_pairs": 141, "acc": 82.98, "r": 70.21, "f1": 80.49},
+      "sora-2": {"n_pairs": 150, "acc": 95.33, "r": 95.33, "f1": 95.33}
+    }
+  }
+}

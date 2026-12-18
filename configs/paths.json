@@ -1,0 +1,25 @@
+{
+  "python_envs": {
+    "train_py": "/data/dualdet/ai/deepvrm_video_v001/env_v001/bin/python",
+    "skyra_py": "/opt/conda/envs/skyra/bin/python"
+  },
+  "checkpoints": {
+    "skyra_rl": "/data/dualdet/new/skyra_g0_temporal_20261118_v001/weights/Skyra-RL",
+    "qwen25_vl_base": "/data/dualdet/ai/deepvrm_video_v001/models/Qwen2.5-VL-7B-Instruct",
+    "v5_lambda2_adapter": "/data/dualdet/new/skyra_v5_20261201/track_a_lambda2/VoVa_Full_fp075.pt",
+    "v5_lambda0_adapter": "/data/dualdet/new/skyra_v5_20261201/track_a_lambda0/VoVa_Full_fp040.pt"
+  },
+  "datasets": {
+    "vif_train_manifest": "/data/dualdet/new/skyra_d3_v4_20261130/train_v4.json",
+    "vif_dev_manifest": "/data/dualdet/new/skyra_d3_v4_20261130/dev_v4.json",
+    "vif_bench_manifest": "/data/dualdet/new/skyra_d3_v4_20261130/bench_v4.json",
+    "genvideo_val_root": "/data/datasets/GenVideo-Val",
+    "genvideo_100k_root": "/data/datasets/C2P-CLIP-DeepfakeDetection/Dataset/100k"
+  },
+  "experiment_dirs": {
+    "v3_e0_dir": "/data/dualdet/new/skyra_tsr_v3_20261126",
+    "v4_dir": "/data/dualdet/new/skyra_d3_v4_20261130",
+    "v5_dir": "/data/dualdet/new/skyra_v5_20261201",
+    "v7_dir": "/data/dualdet/new/skyra_v7_20261202"
+  }
+}

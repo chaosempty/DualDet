@@ -1,0 +1,74 @@
+{
+  "Skyra-RL (answer)": {
+    "raw": {
+      "n_hdvila_real": 65,
+      "n_all_real": 115,
+      "n_fake": 190,
+      "hdvila_spec": 100.0,
+      "hdvila_fpr": 0.0,
+      "all_real_spec": 98.26,
+      "fake_recall": 89.47,
+      "bal_acc": 93.87,
+      "auroc": 93.92
+    },
+    "h264": {
+      "n_hdvila_real": 65,
+      "n_all_real": 115,
+      "n_fake": 190,
+      "hdvila_spec": 100.0,
+      "hdvila_fpr": 0.0,
+      "all_real_spec": 99.13,
+      "fake_recall": 38.42,
+      "bal_acc": 68.78,
+      "auroc": 70.46
+    }
+  },
+  "Skyra-RL (z1>0)": {
+    "raw": {
+      "n_hdvila_real": 65,
+      "n_all_real": 115,
+      "n_fake": 190,
+      "hdvila_spec": 100.0,
+      "hdvila_fpr": 0.0,
+      "all_real_spec": 98.26,
+      "fake_recall": 89.47,
+      "bal_acc": 93.87,
+      "auroc": 93.92
+    },
+    "h264": {
+      "n_hdvila_real": 65,
+      "n_all_real": 115,
+      "n_fake": 190,
+      "hdvila_spec": 100.0,
+      "hdvila_fpr": 0.0,
+      "all_real_spec": 99.13,
+      "fake_recall": 38.42,
+      "bal_acc": 68.78,
+      "auroc": 70.46
+    }
+  },
+  "MLLM-Base (lambda0)": {
+    "raw": {
+      "n_hdvila_real": 65,
+      "n_all_real": 115,
+      "n_fake": 190,
+      "hdvila_spec": 64.62,
+      "hdvila_fpr": 35.38,
+      "all_real_spec": 72.17,
+      "fake_recall": 88.95,
+      "bal_acc": 80.56,
+      "auroc": 91.19
+    },
+    "h264": {
+      "n_hdvila_real": 65,
+      "n_all_real": 115,
+      "n_fake": 190,
+      "hdvila_spec": 93.85,
+      "hdvila_fpr": 6.15,
+      "all_real_spec": 94.78,
+      "fake_recall": 85.26,
+      "bal_acc": 90.02,
+      "auroc": 95.1
+    }
+  }
+}
